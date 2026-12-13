@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0605">
+  <title>Dragon's Hoard — pack the loot, beat the dragon's math</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/game.css">
+  <link rel="stylesheet" href="/css/hud.css">
+  <link rel="stylesheet" href="/css/scenes.css">
+</head>
+<body data-theme="dark">
+  <a class="skip-link" href="#stage">Skip to the game</a>
+
+  <canvas class="embers" data-embers aria-hidden="true"></canvas>
+  <canvas class="grain" data-grain aria-hidden="true"></canvas>
+  <div class="letterbox letterbox-top" aria-hidden="true"></div>
+  <div class="letterbox letterbox-bottom" aria-hidden="true"></div>
+
+  <div class="hud-cam" data-hud-root aria-hidden="true">
+    <div class="hud-corner hud-corner-tl"></div>
+    <div class="hud-corner hud-corner-tr"></div>
+    <div class="hud-corner hud-corner-bl"></div>
+    <div class="hud-corner hud-corner-br"></div>
+    <div class="hud-rec">
+      <span class="hud-rec-dot"></span>
+      <span class="hud-mono">LAIR CAM</span>
+      <span class="hud-mono" data-hud="timecode">00:00:00:00</span>
+    </div>
+    <div class="hud-badge" data-hud="badge">AWAITING SIGNAL</div>
+    <div class="hud-scene hud-mono" data-hud="scene">SCENE 01/07  SIGNAL</div>
+    <div class="hud-rail hud-rail-left">
+      <span class="hud-mono" data-hud="ruler">000</span>
+      <span class="hud-progress-track"><span class="hud-progress-fill" data-hud-progress></span></span>
+    </div>
+    <div class="hud-rail hud-rail-right">
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+      <span class="hud-bar" data-hud-bar></span><span class="hud-bar" data-hud-bar></span>
+    </div>
+    <div class="hud-level">
+      <span class="hud-mono" data-hud="level">LEVEL —  PACK —</span>
+      <span class="hud-mono hud-dim" data-hud="ceiling">CEILING —</span>
+    </div>
+    <div class="hud-subject">
+      <span class="hud-mono" data-hud="frame">FRAME 0000/0240</span>
+      <span class="hud-mono hud-subject-live" data-hud="subject">STANDBY</span>
+    </div>
+    <div class="hud-horizon" data-hud-horizon></div>
+    <div class="hud-crosshair"></div>
+    <div class="hud-focus" data-hud-focus>
+      <span class="hud-focus-label" data-hud-lock></span>
+    </div>
+  </div>
+
+  <div class="utility">
+    <button type="button" class="btn btn-quiet" data-action="calm" aria-pressed="false">Calm mode</button>
+    <button type="button" class="btn btn-quiet" data-action="keys">Keys</button>
+  </div>
+
+  <div class="preloader" data-preloader role="status" aria-live="polite">
+    <p class="preloader-text">LIGHTING TORCHES</p>
+    <p class="preloader-count"><span data-preload-count>00</span><span class="preloader-percent">%</span></p>
+    <p class="preloader-error" data-preload-error role="alert" hidden></p>
+    <button type="button" class="btn" data-action="preload-retry" hidden>Retry</button>
+  </div>
+
+  <main>
+    <section class="scene scene-hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-inner" data-hero-inner>
+        <p class="hero-kicker hud-mono">A POLYOMINO HEIST</p>
+        <h1 class="hero-title" id="hero-title" aria-label="Dragon's Hoard">Dragon&rsquo;s Hoard</h1>
+        <p class="hero-tagline">PACK THE LOOT. BEAT THE DRAGON&rsquo;S MATH.</p>
+        <p class="hero-subline hud-mono" data-hero-subline>TWELVE VAULTS / FOUR TIERS / ONE EXACT ANSWER</p>
+        <p class="hero-cue hud-mono" data-hero-cue>SCROLL</p>
+      </div>
+    </section>
+
+    <section class="scene scene-premise" id="premise" aria-labelledby="premise-title">
+      <div class="premise-inner">
+        <p class="scene-label hud-mono">02 · PREMISE</p>
+        <h2 class="premise-title" id="premise-title" data-split-words>THE DRAGON SLEEPS. YOUR PACK HAS ROOM FOR ALMOST NOTHING.</h2>
+        <div class="premise-stats">
+          <div class="stat">
+            <span class="stat-label hud-mono">TREASURES</span>
+            <span class="stat-value" data-stat="treasures">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label hud-mono">PACK CELLS</span>
+            <span class="stat-value" data-stat="cells">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label hud-mono">CEILING</span>
+            <span class="stat-value" data-stat="ceiling">0</span>
+            <span class="stat-note hud-mono">if shapes did not matter</span>
+          </div>
+        </div>
+        <p class="premise-copy" data-premise-copy>
+          Every value below is real: the demo vault, its shape-blind ceiling, the greedy hoarder&rsquo;s haul
+          and the exact optimum all come from the engine that scores your pack.
+        </p>
+        <svg class="premise-line" viewBox="0 0 1000 8" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 4 H1000" data-premise-line></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="scene scene-gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-pin">
+        <div class="gallery-head">
+          <p class="scene-label hud-mono">03 · TREASURES</p>
+          <h2 id="gallery-title">FOURTEEN TREASURES</h2>
+          <p class="scene-note">One treasure per polyomino. Gold per cell is the treasure&rsquo;s base density.</p>
+        </div>
+        <div class="gallery-track" data-gallery-track></div>
+      </div>
+    </section>
+
+    <section class="scene scene-oracle" id="oracle" aria-labelledby="oracle-title">
+      <div class="oracle-stage">
+        <header class="oracle-head">
+          <p class="scene-label hud-mono">04 · ORACLE</p>
+          <h2 id="oracle-title">THE DRAGON&rsquo;S MATH</h2>
+        </header>
+        <div class="oracle-beat" data-beat="1">
+          <h3>01 · THE CEILING</h3>
+          <p class="oracle-copy">A knapsack pass ignores shape. It fills capacity by value and gives an upper bound no pack can beat.</p>
+          <div class="dp-wrap"><table class="dp-table" data-dp-table aria-label="Knapsack table"></table></div>
+          <p class="oracle-number">CEILING <span data-oracle-ceiling>0</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene scene-vault" id="vault" aria-labelledby="vault-title">
+      <div class="vault-head">
+        <p class="scene-label hud-mono">05 · VAULT</p>
+        <h2 id="vault-title">TWELVE DOORS</h2>
+        <p class="scene-note">Every door is open. Best stars come from your own saved runs in this browser.</p>
+        <div class="vault-actions">
+          <button type="button" class="btn btn-quiet" data-action="daily">Daily Hoard</button>
+          <label class="tier-pick">
+            <span class="sr-only">Random tier</span>
+            <select class="select" data-action="random-tier">
+              <option value="1">Tier 1</option>
+              <option value="2">Tier 2</option>
+              <option value="3">Tier 3</option>
+              <option value="4">Tier 4</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-quiet" data-action="random">Random</button>
+          <button type="button" class="btn btn-quiet" data-action="help">How to play</button>
+        </div>
+        <p class="picker-status" data-testid="list-status" role="status" aria-live="polite">Loading the vaults…</p>
+      </div>
+      <ol class="level-grid" data-testid="level-list" aria-label="Campaign levels"></ol>
+    </section>
+
+    <section class="scene scene-stage" id="stage" aria-labelledby="stage-title">
+      <div class="stage-head">
+        <p class="scene-label hud-mono">06 · STAGE</p>
+        <h2 id="stage-title">CLOSE THE PACK</h2>
+        <p class="scene-note">Drag, tap or use the keyboard. The solver never moves your pieces.</p>
+        <p class="scene-note">Your score is the gold you pack. The <strong>ceiling</strong> ignores shapes and is the most any pack could hold; the <strong>optimum</strong> is the best real pack. The bar under the board tracks your gold against the ceiling.</p>
+      </div>
+      <div class="stage-mount" data-game-mount></div>
+    </section>
+
+    <section class="scene scene-fin" id="fin" aria-labelledby="fin-title">
+      <div class="flip-grid" data-flip-grid>
+        <button type="button" class="flip" data-flip aria-pressed="false">
+          <span class="flip-inner">
+            <span class="flip-face flip-front">
+              <span class="flip-index hud-mono">01</span>
+              <span class="flip-title">HOW SCORING WORKS</span>
+            </span>
+            <span class="flip-face flip-back">
+              <span class="flip-title">SCORE</span>
+              <span class="flip-copy">Score is the sum of the values of the treasures you place. Stars follow the ratio to the exact optimum: 50%, 75%, 90%, and a perfect pack. Empty cells cost nothing but opportunity.</span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="flip" data-flip aria-pressed="false">
+          <span class="flip-inner">
+            <span class="flip-face flip-front">
+              <span class="flip-index hud-mono">02</span>
+              <span class="flip-title">WHY IT IS EXACT</span>
+            </span>
+            <span class="flip-face flip-back">
+              <span class="flip-title">PROOF, NOT LUCK</span>
+              <span class="flip-copy">The solver enumerates every arrangement once with a memoised bitmask over occupied cells and used items. It compares its answer with a brute-force search in the self-check.</span>
+            </span>
+          </span>
+        </button>
+        <button type="button" class="flip" data-flip aria-pressed="false">
+          <span class="flip-inner">
+            <span class="flip-face flip-front">
+              <span class="flip-index hud-mono">03</span>
+              <span class="flip-title">LIMITS</span>
+            </span>
+            <span class="flip-face flip-back">
+              <span class="flip-title">HONEST BOUNDS</span>
+              <span class="flip-copy">Boards stop at 36 cells and 20 items. The ceiling is the shape-blind knapsack value, so it can sit above the optimum. All art is procedural CSS, canvas and SVG; no photographs.</span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <h2 class="fin-logotype" id="fin-title" aria-label="Dragon's Hoard">Dragon&rsquo;s Hoard</h2>
+      <button type="button" class="btn btn-primary fin-again" data-action="again">HOARD AGAIN</button>
+      <p class="fin-credits hud-mono">
+        GSAP 3.15.1 (standard licence) · Lenis 1.3.30 (MIT) · Anton and JetBrains Mono (SIL OFL 1.1).
+        Treasure art, texture and layout are procedural.
+      </p>
+    </section>
+  </main>
+
+  <dialog class="modal" id="help-dialog" aria-labelledby="help-title">
+    <form method="dialog" class="modal-form">
+      <h2 id="help-title">How to play</h2>
+      <ol class="help-steps">
+        <li>
+          <h3>Pick the loot</h3>
+          <p>Drag a treasure from the tray onto the backpack, or tap the piece and then tap a cell. The handle dot shows where your finger holds it.</p>
+        </li>
+        <li>
+          <h3>Turn it</h3>
+          <p>Press <kbd>R</kbd> or <kbd>E</kbd> to turn clockwise, <kbd>Q</kbd> for anticlockwise. While dragging you can also use the mouse wheel or right click.</p>
+        </li>
+        <li>
+          <h3>Close the pack</h3>
+          <p>Submit to compare your haul with the exact optimum. Stars mark the ratio: 50%, 75%, 90%, and a perfect pack. Press <kbd>H</kbd> or Reveal to draw the optimal layout on the board at any time, even before you close the pack.</p>
+        </li>
+      </ol>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary" value="close">Got it</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="keys-dialog" aria-labelledby="keys-title">
+    <form method="dialog" class="modal-form">
+      <h2 id="keys-title">Keys</h2>
+      <dl class="key-list">
+        <div><dt><kbd>Tab</kbd></dt><dd>Move between tray pieces and placed pieces.</dd></div>
+        <div><dt><kbd>Enter</kbd> / <kbd>Space</kbd></dt><dd>Select a piece, then place it.</dd></div>
+        <div><dt><kbd>Arrows</kbd></dt><dd>Move the handle over the board.</dd></div>
+        <div><dt><kbd>R</kbd> / <kbd>E</kbd> / <kbd>Q</kbd></dt><dd><kbd>R</kbd> and <kbd>E</kbd> turn clockwise. <kbd>Q</kbd> turns anticlockwise.</dd></div>
+        <div><dt><kbd>H</kbd></dt><dd>Show or hide the optimal layout.</dd></div>
+        <div><dt><kbd>Escape</kbd></dt><dd>Cancel the held piece.</dd></div>
+        <div><dt><kbd>Delete</kbd> / <kbd>Backspace</kbd></dt><dd>Send a placed piece back to the tray.</dd></div>
+        <div><dt><kbd>Ctrl</kbd> + <kbd>Z</kbd></dt><dd>Undo the last action.</dd></div>
+      </dl>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary" value="close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script defer src="/vendor/gsap.min.js"></script>
+  <script defer src="/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="/vendor/lenis.min.js"></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+/* Camera HUD. Decorative overlay: aria-hidden in the markup.
+   Class name avoids .hud, which the game uses for its readout row. */
+.hud-cam {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  mix-blend-mode: difference;
+  color: #cfc6b4;
+  font-family: var(--data);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hud-mono {
+  font-family: var(--data);
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hud-dim {
+  color: rgba(207, 198, 180, 0.55);
+}
+
+.hud-rec {
+  position: absolute;
+  top: 22px;
+  left: 26px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hud-rec-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--crimson);
+  box-shadow: 0 0 10px rgba(179, 18, 42, 0.9);
+  animation: rec-blink 1.6s steps(2, end) infinite;
+}
+
+@keyframes rec-blink {
+  50% { opacity: 0.25; }
+}
+
+.hud-badge {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border: 1px solid rgba(207, 198, 180, 0.25);
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+}
+
+.hud-scene {
+  position: absolute;
+  top: 22px;
+  right: 200px;
+}
+
+.hud-rail {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hud-rail-left {
+  left: 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud-progress-track {
+  position: relative;
+  width: 2px;
+  height: 160px;
+  background: rgba(207, 198, 180, 0.18);
+  overflow: hidden;
+}
+
+.hud-progress-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--gold);
+  transform-origin: top center;
+  transform: scaleY(0.02);
+}
+
+.hud-rail-right {
+  right: 26px;
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 40px;
+}
+
+.hud-bar {
+  --bar: 8px;
+  width: 2px;
+  height: var(--bar);
+  background: rgba(207, 198, 180, 0.6);
+  transition: height 160ms linear;
+}
+
+.hud-level {
+  position: absolute;
+  left: 26px;
+  bottom: 26px;
+  display: grid;
+  gap: 4px;
+}
+
+.hud-subject {
+  position: absolute;
+  right: 26px;
+  bottom: 26px;
+  display: grid;
+  gap: 4px;
+  text-align: right;
+}
+
+.hud-subject-live {
+  color: var(--gold);
+  mix-blend-mode: normal;
+}
+
+.hud-horizon {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 64%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(207, 198, 180, 0.35), transparent);
+  transform-origin: center;
+}
+
+.hud-crosshair {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 26px;
+  height: 26px;
+  margin: -13px 0 0 -13px;
+  border: 1px solid rgba(207, 198, 180, 0.35);
+  border-radius: 50%;
+}
+
+.hud-crosshair::before,
+.hud-crosshair::after {
+  content: "";
+  position: absolute;
+  background: rgba(207, 198, 180, 0.35);
+}
+
+.hud-crosshair::before {
+  left: 50%;
+  top: -8px;
+  width: 1px;
+  height: 8px;
+}
+
+.hud-crosshair::after {
+  left: 50%;
+  bottom: -8px;
+  width: 1px;
+  height: 8px;
+}
+
+.hud-focus {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  border: 1px solid rgba(207, 198, 180, 0.28);
+  transition: border-color 160ms linear, width 160ms linear, height 160ms linear;
+}
+
+.hud-focus::before,
+.hud-focus::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 1px solid rgba(207, 198, 180, 0.5);
+}
+
+.hud-focus::before {
+  left: -1px;
+  top: -1px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.hud-focus::after {
+  right: -1px;
+  bottom: -1px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.hud-focus.is-locked {
+  border-color: var(--gold);
+  width: 62px;
+  height: 62px;
+  margin: -31px 0 0 -31px;
+}
+
+.hud-focus-label {
+  position: absolute;
+  left: 50%;
+  top: -18px;
+  transform: translateX(-50%);
+  font-size: 0.55rem;
+  color: var(--gold);
+  mix-blend-mode: normal;
+}
+
+.hud-corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(207, 198, 180, 0.28);
+}
+
+.hud-corner-tl { left: 14px; top: 14px; border-right: 0; border-bottom: 0; }
+.hud-corner-tr { right: 14px; top: 14px; border-left: 0; border-bottom: 0; }
+.hud-corner-bl { left: 14px; bottom: 14px; border-right: 0; border-top: 0; }
+.hud-corner-br { right: 14px; bottom: 14px; border-left: 0; border-top: 0; }
+
+.letterbox {
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 9vh;
+  background: #050302;
+  z-index: 60;
+  pointer-events: none;
+  transform: scaleY(0);
+}
+
+.letterbox-top {
+  top: 0;
+  transform-origin: top center;
+}
+
+.letterbox-bottom {
+  bottom: 0;
+  transform-origin: bottom center;
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 40;
+  opacity: 0.06;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+.utility {
+  position: fixed;
+  right: 22px;
+  bottom: 66px;
+  z-index: 80;
+  display: flex;
+  gap: 6px;
+}
+
+.utility .btn {
+  min-height: 32px;
+  padding: 4px 10px;
+  font-size: 0.6rem;
+  background: rgba(10, 6, 5, 0.72);
+}
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  background: var(--ink);
+  color: var(--bone);
+  transition: opacity 420ms var(--ease), visibility 420ms linear;
+}
+
+.preloader.is-done {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.preloader-text {
+  font-family: var(--data);
+  font-size: 0.66rem;
+  letter-spacing: 0.34em;
+  color: var(--gold);
+}
+
+.preloader-count {
+  font-family: var(--display);
+  font-size: clamp(3rem, 8vw, 5.4rem);
+  color: var(--bone);
+  line-height: 1;
+}
+
+.preloader-percent {
+  font-family: var(--data);
+  font-size: 0.8rem;
+  color: var(--dim);
+  margin-left: 4px;
+}
+
+.preloader-error {
+  max-width: 40ch;
+  font-family: var(--data);
+  font-size: 0.72rem;
+  color: #ffb9b9;
+  text-align: center;
+}
+
+@media (max-width: 899px) {
+  .hud-rail,
+  .hud-crosshair,
+  .hud-focus,
+  .hud-horizon,
+  .hud-corner {
+    display: none;
+  }
+
+  .hud-scene {
+    right: 16px;
+    top: 46px;
+    font-size: 0.56rem;
+  }
+
+  .hud-rec {
+    left: 16px;
+    top: 18px;
+  }
+
+  .hud-badge {
+    display: none;
+  }
+
+  .hud-level {
+    left: 16px;
+    bottom: 14px;
+    font-size: 0.56rem;
+  }
+
+  .hud-subject {
+    right: 16px;
+    bottom: 14px;
+    font-size: 0.56rem;
+  }
+
+  .utility {
+    right: 12px;
+    bottom: 54px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-rec-dot {
+    animation: none;
+  }
+}

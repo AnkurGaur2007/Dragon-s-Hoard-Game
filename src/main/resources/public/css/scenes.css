@@ -1,0 +1,644 @@
+body {
+  overflow-x: hidden;
+}
+
+main {
+  position: relative;
+  z-index: 10;
+}
+
+.scene {
+  position: relative;
+  padding: clamp(56px, 9vh, 120px) 4vw;
+}
+
+.scene-label {
+  color: var(--ember);
+  margin-bottom: 14px;
+}
+
+.scene-note {
+  max-width: 46ch;
+  color: var(--dim);
+  font-size: 0.92rem;
+}
+
+/* ---------------------------------------------------------------- hero */
+
+.scene-hero {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-cut {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: #efe6d2;
+  clip-path: circle(0% at 50% 50%);
+  pointer-events: none;
+}
+
+.reveal-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  background: var(--gold);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.perfect-banner {
+  position: fixed;
+  left: 50%;
+  top: 18vh;
+  transform: translateX(-50%);
+  z-index: 75;
+  padding: 10px 22px;
+  border: 1px solid var(--gold);
+  background: rgba(10, 6, 5, 0.86);
+  pointer-events: none;
+}
+
+.perfect-banner-text {
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 2.4vw, 2rem);
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.stamp-star {
+  display: inline-block;
+  font-family: var(--data);
+  color: rgba(239, 230, 210, 0.3);
+  padding: 0 2px;
+}
+
+.stamp-star.is-on {
+  color: var(--gold);
+  text-shadow: 0 0 18px rgba(242, 184, 75, 0.55);
+}
+
+.hero-inner {
+  width: 100%;
+  justify-self: stretch;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+
+.hero-kicker {
+  color: var(--ember);
+  letter-spacing: 0.4em;
+}
+
+.hero-title {
+  width: 100%;
+  font-family: var(--display);
+  font-size: clamp(54px, 15vw, 260px);
+  line-height: 0.86;
+  text-transform: none;
+  white-space: nowrap;
+  color: var(--gold);
+  filter: drop-shadow(0 8px 40px rgba(255, 90, 31, 0.35));
+  will-change: transform, filter;
+}
+
+/* One gradient per glyph: a background clip on the split spans would paint
+   only the first letter in Chromium. */
+.hero-title .char {
+  background: linear-gradient(180deg, #ffe3a8 0%, var(--gold) 42%, #c9801f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-title .char-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.hero-title .char {
+  display: inline-block;
+  will-change: transform;
+}
+
+.hero-tagline {
+  font-family: var(--data);
+  font-size: clamp(0.62rem, 0.5rem + 0.5vw, 0.86rem);
+  letter-spacing: 0.24em;
+  color: var(--bone);
+}
+
+.hero-subline {
+  color: var(--dim);
+  letter-spacing: 0.2em;
+}
+
+.hero-cue {
+  margin-top: 4vh;
+  color: var(--gold);
+  letter-spacing: 0.36em;
+}
+
+/* ---------------------------------------------------------------- premise */
+
+.scene-premise {
+  min-height: 140vh;
+  display: grid;
+  align-items: center;
+  background:
+    radial-gradient(900px 500px at 15% 10%, rgba(179, 18, 42, 0.09), transparent 65%),
+    linear-gradient(180deg, #efe6d2, #e3d7bd);
+  color: #241a12;
+}
+
+body[data-theme="bone"] {
+  background: #efe6d2;
+}
+
+.scene-premise .scene-label {
+  color: #8a2a14;
+}
+
+.premise-inner {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 26px;
+}
+
+.premise-title {
+  font-size: clamp(2rem, 1.2rem + 4.6vw, 5.2rem);
+  line-height: 0.98;
+  color: #1b120c;
+  max-width: 20ch;
+}
+
+.premise-title .word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.premise-title .word-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.premise-stats {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  border-top: 1px solid rgba(27, 18, 12, 0.25);
+  padding-top: 18px;
+}
+
+.stat-label {
+  display: block;
+  color: #6b4a34;
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+  line-height: 1;
+  color: #1b120c;
+}
+
+.stat-note {
+  display: block;
+  margin-top: 4px;
+  color: #7a5440;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: none;
+}
+
+.premise-copy {
+  max-width: 62ch;
+  color: #4a3526;
+  font-size: 0.98rem;
+}
+
+.premise-line {
+  width: 100%;
+  height: 8px;
+  overflow: visible;
+}
+
+.premise-line path {
+  fill: none;
+  stroke: #b3122a;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+/* ---------------------------------------------------------------- gallery */
+
+.scene-gallery {
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 12vh;
+  overflow: hidden;
+}
+
+.gallery-head {
+  padding: 0 4vw;
+  display: grid;
+  gap: 10px;
+  max-width: 900px;
+}
+
+.gallery-head h2 {
+  font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem);
+}
+
+.gallery-track {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 58vh;
+  padding: 30px 4vw 10px;
+  will-change: transform;
+}
+
+.treasure-card {
+  flex: 0 0 auto;
+  width: clamp(220px, 22vw, 300px);
+  padding: 18px;
+  border: 1px solid var(--faint);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(220px 160px at 70% 0%, rgba(242, 184, 75, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(30, 19, 14, 0.92), rgba(10, 6, 5, 0.95));
+  display: grid;
+  gap: 12px;
+}
+
+.treasure-glyph {
+  width: 46px;
+  height: 46px;
+  color: var(--gold);
+}
+
+.treasure-shape {
+  display: grid;
+  gap: 2px;
+  width: max-content;
+}
+
+.treasure-cell {
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--piece-color, var(--gold)) 78%, black 22%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  opacity: 0.4;
+  transition: opacity 220ms linear;
+}
+
+.treasure-cell.is-lit {
+  opacity: 1;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--piece-color, var(--gold)) 60%, transparent);
+}
+
+.treasure-name {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.treasure-meta {
+  font-family: var(--data);
+  font-size: 0.66rem;
+  color: var(--dim);
+}
+
+/* ---------------------------------------------------------------- oracle */
+
+.scene-oracle {
+  min-height: 100vh;
+  padding-top: 12vh;
+  overflow: hidden;
+}
+
+.oracle-stage {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: clamp(40px, 8vh, 90px);
+}
+
+.oracle-head h2 {
+  font-size: clamp(1.9rem, 1.2rem + 3vw, 3.6rem);
+}
+
+.oracle-beat {
+  display: grid;
+  gap: 16px;
+  max-width: 1000px;
+}
+
+.oracle-beat h3 {
+  font-family: var(--data);
+  font-size: 0.72rem;
+  letter-spacing: 0.24em;
+  color: var(--gold);
+}
+
+.oracle-copy {
+  max-width: 58ch;
+  color: var(--dim);
+}
+
+.dp-wrap {
+  overflow-x: auto;
+  padding-bottom: 6px;
+  max-width: 100%;
+}
+
+.dp-table {
+  border-collapse: collapse;
+  font-family: var(--data);
+  font-size: 0.52rem;
+}
+
+.dp-table td {
+  width: 22px;
+  height: 20px;
+  text-align: center;
+  border: 1px solid rgba(239, 230, 210, 0.12);
+  color: rgba(239, 230, 210, 0.55);
+  opacity: 0;
+}
+
+.dp-table td.is-shown {
+  opacity: 1;
+}
+
+.dp-table td.is-current {
+  background: rgba(255, 90, 31, 0.35);
+  color: #fff;
+}
+
+.dp-table td.is-chosen {
+  background: rgba(242, 184, 75, 0.28);
+  color: var(--gold);
+  opacity: 1;
+}
+
+.oracle-number {
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 1.2rem + 2vw, 2.8rem);
+  color: var(--bone);
+  letter-spacing: 0.04em;
+}
+
+.oracle-number span {
+  color: var(--gold);
+}
+
+/* ---------------------------------------------------------------- vault */
+
+.scene-vault {
+  min-height: 100vh;
+}
+
+.vault-head {
+  display: grid;
+  gap: 10px;
+  max-width: 900px;
+  margin-bottom: 24px;
+}
+
+.vault-head h2 {
+  font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
+}
+
+.vault-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.level-card {
+  position: relative;
+  border-left: 2px solid transparent;
+}
+
+.level-card[data-tier="1"] { border-left-color: #6fbf8f; }
+.level-card[data-tier="2"] { border-left-color: #93b6e3; }
+.level-card[data-tier="3"] { border-left-color: #d98b3a; }
+.level-card[data-tier="4"] { border-left-color: #b3122a; }
+
+.level-card:hover,
+.level-card:focus-visible {
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------------------------------------- stage */
+
+.scene-stage {
+  min-height: 100vh;
+  padding-left: 3vw;
+  padding-right: 3vw;
+}
+
+.stage-head {
+  width: min(1500px, 100%);
+  margin: 0 auto 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.stage-head h2 {
+  font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem);
+}
+
+.stage-mount {
+  width: min(1500px, 100%);
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(700px 340px at 20% 0%, rgba(255, 90, 31, 0.09), transparent 65%),
+    linear-gradient(180deg, rgba(24, 15, 11, 0.95), rgba(9, 6, 4, 0.94));
+  padding: clamp(12px, 2vw, 22px);
+  min-height: 320px;
+}
+
+/* ---------------------------------------------------------------- fin */
+
+.scene-fin {
+  min-height: 100vh;
+  display: grid;
+  gap: clamp(30px, 6vh, 60px);
+  justify-items: center;
+  text-align: center;
+  padding-bottom: 14vh;
+}
+
+.flip-grid {
+  width: min(1200px, 100%);
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  text-align: left;
+}
+
+.flip {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  height: 240px;
+  perspective: 900px;
+  cursor: pointer;
+  color: inherit;
+}
+
+.flip-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 520ms var(--ease);
+}
+
+.flip[aria-pressed="true"] .flip-inner {
+  transform: rotateY(180deg);
+}
+
+/* A mouse flips the card on hover; touch and keyboard still use the click. */
+@media (hover: hover) and (pointer: fine) {
+  .flip:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border: 1px solid var(--faint);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: grid;
+  align-content: space-between;
+  background: linear-gradient(180deg, rgba(30, 19, 14, 0.94), rgba(10, 6, 5, 0.96));
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+  align-content: start;
+  gap: 10px;
+}
+
+.flip-index {
+  color: var(--ember);
+}
+
+.flip-title {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.2rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.flip-copy {
+  font-size: 0.86rem;
+  color: var(--dim);
+  line-height: 1.5;
+}
+
+.fin-logotype {
+  width: min(1200px, 92vw);
+  font-size: clamp(2.4rem, 10vw, 9rem);
+  line-height: 0.9;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--gold);
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.fin-again {
+  min-height: 52px;
+  padding: 12px 28px;
+}
+
+.fin-credits {
+  max-width: 70ch;
+  color: var(--dim);
+  font-size: 0.62rem;
+  line-height: 1.8;
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+
+/* ---------------------------------------------------------------- responsive */
+
+@media (min-width: 900px) {
+  .scene-oracle {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 899px) {
+  .scene {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .scene-hero {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .hero-title {
+    white-space: nowrap;
+  }
+
+  .gallery-track {
+    flex-direction: column;
+    padding: 22px 20px;
+  }
+
+  .treasure-card {
+    width: 100%;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 10px 16px;
+  }
+
+  .treasure-shape {
+    grid-row: 1 / span 3;
+  }
+
+  .fin-logotype {
+    white-space: normal;
+  }
+
+  .flip {
+    height: 210px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner {
+    transition: none;
+  }
+}

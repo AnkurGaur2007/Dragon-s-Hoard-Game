@@ -1,0 +1,1145 @@
+{
+  "version" : 1,
+  "levels" : [ {
+    "id" : "c01",
+    "name" : "Kobold Cache I",
+    "tier" : 1,
+    "w" : 4,
+    "h" : 4,
+    "seed" : 100000,
+    "derivedSeed" : 100000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 96
+    }, {
+      "id" : 1,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    }, {
+      "id" : 2,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 105
+    }, {
+      "id" : 3,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 95
+    }, {
+      "id" : 4,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    }, {
+      "id" : 5,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 77
+    } ],
+    "optimum" : {
+      "value" : 358,
+      "placements" : [ {
+        "itemId" : 2,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 0,
+        "turns" : 0,
+        "x" : 1,
+        "y" : 0
+      }, {
+        "itemId" : 5,
+        "turns" : 1,
+        "x" : 2,
+        "y" : 1
+      }, {
+        "itemId" : 1,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 2
+      } ],
+      "statesExplored" : 1959,
+      "solveMs" : 48
+    },
+    "areaBound" : 376,
+    "greedyValue" : 296
+  }, {
+    "id" : "c02",
+    "name" : "Kobold Cache II",
+    "tier" : 1,
+    "w" : 4,
+    "h" : 4,
+    "seed" : 101000,
+    "derivedSeed" : 101001,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 128
+    }, {
+      "id" : 1,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 96
+    }, {
+      "id" : 2,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    }, {
+      "id" : 3,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 64
+    }, {
+      "id" : 4,
+      "treasureId" : "ruby",
+      "shapeId" : "DOMINO",
+      "name" : "Dragon Ruby",
+      "value" : 64
+    }, {
+      "id" : 5,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 84
+    } ],
+    "optimum" : {
+      "value" : 372,
+      "placements" : [ {
+        "itemId" : 0,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 1,
+        "turns" : 2,
+        "x" : 1,
+        "y" : 0
+      }, {
+        "itemId" : 5,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 2
+      }, {
+        "itemId" : 4,
+        "turns" : 1,
+        "x" : 3,
+        "y" : 2
+      } ],
+      "statesExplored" : 3672,
+      "solveMs" : 29
+    },
+    "areaBound" : 388,
+    "greedyValue" : 368
+  }, {
+    "id" : "c03",
+    "name" : "Kobold Cache III",
+    "tier" : 1,
+    "w" : 4,
+    "h" : 4,
+    "seed" : 102000,
+    "derivedSeed" : 102000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 109
+    }, {
+      "id" : 1,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 115
+    }, {
+      "id" : 2,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 68
+    }, {
+      "id" : 3,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 64
+    }, {
+      "id" : 4,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    }, {
+      "id" : 5,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 105
+    } ],
+    "optimum" : {
+      "value" : 329,
+      "placements" : [ {
+        "itemId" : 1,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 5,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 1
+      }, {
+        "itemId" : 0,
+        "turns" : 0,
+        "x" : 2,
+        "y" : 2
+      } ],
+      "statesExplored" : 1715,
+      "solveMs" : 25
+    },
+    "areaBound" : 409,
+    "greedyValue" : 304
+  }, {
+    "id" : "c04",
+    "name" : "Goblin Stash I",
+    "tier" : 2,
+    "w" : 5,
+    "h" : 4,
+    "seed" : 200000,
+    "derivedSeed" : 200000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 115
+    }, {
+      "id" : 1,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 54
+    }, {
+      "id" : 2,
+      "treasureId" : "dagger",
+      "shapeId" : "TRI_L",
+      "name" : "Jeweled Dagger",
+      "value" : 53
+    }, {
+      "id" : 3,
+      "treasureId" : "ingot",
+      "shapeId" : "TRI_I",
+      "name" : "Silver Ingot",
+      "value" : 60
+    }, {
+      "id" : 4,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 88
+    }, {
+      "id" : 5,
+      "treasureId" : "goblet",
+      "shapeId" : "PENT_U",
+      "name" : "Silver Goblet",
+      "value" : 125
+    }, {
+      "id" : 6,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 77
+    }, {
+      "id" : 7,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    } ],
+    "optimum" : {
+      "value" : 465,
+      "placements" : [ {
+        "itemId" : 5,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 6,
+        "turns" : 2,
+        "x" : 1,
+        "y" : 0
+      }, {
+        "itemId" : 4,
+        "turns" : 3,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 0,
+        "turns" : 0,
+        "x" : 2,
+        "y" : 2
+      }, {
+        "itemId" : 3,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 3
+      } ],
+      "statesExplored" : 39342,
+      "solveMs" : 83
+    },
+    "areaBound" : 468,
+    "greedyValue" : 328
+  }, {
+    "id" : "c05",
+    "name" : "Goblin Stash II",
+    "tier" : 2,
+    "w" : 5,
+    "h" : 4,
+    "seed" : 201000,
+    "derivedSeed" : 201000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 110
+    }, {
+      "id" : 1,
+      "treasureId" : "ruby",
+      "shapeId" : "DOMINO",
+      "name" : "Dragon Ruby",
+      "value" : 40
+    }, {
+      "id" : 2,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 68
+    }, {
+      "id" : 3,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 76
+    }, {
+      "id" : 4,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    }, {
+      "id" : 5,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 115
+    }, {
+      "id" : 6,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 115
+    }, {
+      "id" : 7,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 100
+    } ],
+    "optimum" : {
+      "value" : 516,
+      "placements" : [ {
+        "itemId" : 0,
+        "turns" : 2,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 5,
+        "turns" : 1,
+        "x" : 2,
+        "y" : 0
+      }, {
+        "itemId" : 7,
+        "turns" : 3,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 6,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 1
+      }, {
+        "itemId" : 3,
+        "turns" : 0,
+        "x" : 1,
+        "y" : 3
+      } ],
+      "statesExplored" : 22763,
+      "solveMs" : 36
+    },
+    "areaBound" : 520,
+    "greedyValue" : 448
+  }, {
+    "id" : "c06",
+    "name" : "Goblin Stash III",
+    "tier" : 2,
+    "w" : 5,
+    "h" : 4,
+    "seed" : 202000,
+    "derivedSeed" : 202000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 76
+    }, {
+      "id" : 1,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 76
+    }, {
+      "id" : 2,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 64
+    }, {
+      "id" : 3,
+      "treasureId" : "goblet",
+      "shapeId" : "PENT_U",
+      "name" : "Silver Goblet",
+      "value" : 156
+    }, {
+      "id" : 4,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 130
+    }, {
+      "id" : 5,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 130
+    }, {
+      "id" : 6,
+      "treasureId" : "coin",
+      "shapeId" : "MONO",
+      "name" : "Gold Coin",
+      "value" : 22
+    }, {
+      "id" : 7,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 92
+    } ],
+    "optimum" : {
+      "value" : 514,
+      "placements" : [ {
+        "itemId" : 3,
+        "turns" : 2,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 6,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 0,
+        "turns" : 1,
+        "x" : 4,
+        "y" : 0
+      }, {
+        "itemId" : 4,
+        "turns" : 2,
+        "x" : 0,
+        "y" : 1
+      }, {
+        "itemId" : 5,
+        "turns" : 2,
+        "x" : 2,
+        "y" : 1
+      } ],
+      "statesExplored" : 14038,
+      "solveMs" : 31
+    },
+    "areaBound" : 530,
+    "greedyValue" : 438
+  }, {
+    "id" : "c07",
+    "name" : "Marauder's Vault I",
+    "tier" : 3,
+    "w" : 5,
+    "h" : 5,
+    "seed" : 300000,
+    "derivedSeed" : 300000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 109
+    }, {
+      "id" : 1,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 154
+    }, {
+      "id" : 2,
+      "treasureId" : "ruby",
+      "shapeId" : "DOMINO",
+      "name" : "Dragon Ruby",
+      "value" : 40
+    }, {
+      "id" : 3,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 85
+    }, {
+      "id" : 4,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 88
+    }, {
+      "id" : 5,
+      "treasureId" : "dagger",
+      "shapeId" : "TRI_L",
+      "name" : "Jeweled Dagger",
+      "value" : 66
+    }, {
+      "id" : 6,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 163
+    }, {
+      "id" : 7,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 84
+    }, {
+      "id" : 8,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 77
+    } ],
+    "optimum" : {
+      "value" : 676,
+      "placements" : [ {
+        "itemId" : 6,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 0,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 1,
+        "turns" : 3,
+        "x" : 0,
+        "y" : 1
+      }, {
+        "itemId" : 4,
+        "turns" : 2,
+        "x" : 2,
+        "y" : 2
+      }, {
+        "itemId" : 8,
+        "turns" : 2,
+        "x" : 0,
+        "y" : 3
+      }, {
+        "itemId" : 3,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 3
+      } ],
+      "statesExplored" : 98840,
+      "solveMs" : 98
+    },
+    "areaBound" : 683,
+    "greedyValue" : 554
+  }, {
+    "id" : "c08",
+    "name" : "Marauder's Vault II",
+    "tier" : 3,
+    "w" : 5,
+    "h" : 5,
+    "seed" : 301000,
+    "derivedSeed" : 301000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 64
+    }, {
+      "id" : 1,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 130
+    }, {
+      "id" : 2,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 70
+    }, {
+      "id" : 3,
+      "treasureId" : "amulet",
+      "shapeId" : "PENT_PLUS",
+      "name" : "Sun Amulet",
+      "value" : 140
+    }, {
+      "id" : 4,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 105
+    }, {
+      "id" : 5,
+      "treasureId" : "goblet",
+      "shapeId" : "PENT_U",
+      "name" : "Silver Goblet",
+      "value" : 125
+    }, {
+      "id" : 6,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 109
+    }, {
+      "id" : 7,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 70
+    }, {
+      "id" : 8,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 109
+    } ],
+    "optimum" : {
+      "value" : 593,
+      "placements" : [ {
+        "itemId" : 1,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 4,
+        "turns" : 1,
+        "x" : 2,
+        "y" : 0
+      }, {
+        "itemId" : 2,
+        "turns" : 3,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 7,
+        "turns" : 3,
+        "x" : 1,
+        "y" : 2
+      }, {
+        "itemId" : 6,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 3
+      }, {
+        "itemId" : 8,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 3
+      } ],
+      "statesExplored" : 53439,
+      "solveMs" : 61
+    },
+    "areaBound" : 613,
+    "greedyValue" : 533
+  }, {
+    "id" : "c09",
+    "name" : "Marauder's Vault III",
+    "tier" : 3,
+    "w" : 5,
+    "h" : 5,
+    "seed" : 302000,
+    "derivedSeed" : 302000,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 84
+    }, {
+      "id" : 1,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 130
+    }, {
+      "id" : 2,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 67
+    }, {
+      "id" : 3,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 120
+    }, {
+      "id" : 4,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 76
+    }, {
+      "id" : 5,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 96
+    }, {
+      "id" : 6,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 100
+    }, {
+      "id" : 7,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 92
+    }, {
+      "id" : 8,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 92
+    } ],
+    "optimum" : {
+      "value" : 630,
+      "placements" : [ {
+        "itemId" : 1,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 3,
+        "turns" : 0,
+        "x" : 2,
+        "y" : 0
+      }, {
+        "itemId" : 7,
+        "turns" : 1,
+        "x" : 1,
+        "y" : 1
+      }, {
+        "itemId" : 5,
+        "turns" : 1,
+        "x" : 3,
+        "y" : 1
+      }, {
+        "itemId" : 6,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 3
+      }, {
+        "itemId" : 8,
+        "turns" : 0,
+        "x" : 2,
+        "y" : 3
+      } ],
+      "statesExplored" : 444,
+      "solveMs" : 24
+    },
+    "areaBound" : 630,
+    "greedyValue" : 538
+  }, {
+    "id" : "c10",
+    "name" : "The Dragon's Hoard I",
+    "tier" : 4,
+    "w" : 6,
+    "h" : 5,
+    "seed" : 400000,
+    "derivedSeed" : 400001,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 70
+    }, {
+      "id" : 1,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 88
+    }, {
+      "id" : 2,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 84
+    }, {
+      "id" : 3,
+      "treasureId" : "coin",
+      "shapeId" : "MONO",
+      "name" : "Gold Coin",
+      "value" : 14
+    }, {
+      "id" : 4,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 92
+    }, {
+      "id" : 5,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 163
+    }, {
+      "id" : 6,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 92
+    }, {
+      "id" : 7,
+      "treasureId" : "goblet",
+      "shapeId" : "PENT_U",
+      "name" : "Silver Goblet",
+      "value" : 100
+    }, {
+      "id" : 8,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 154
+    }, {
+      "id" : 9,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 77
+    }, {
+      "id" : 10,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 76
+    } ],
+    "optimum" : {
+      "value" : 773,
+      "placements" : [ {
+        "itemId" : 5,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 1,
+        "turns" : 1,
+        "x" : 2,
+        "y" : 0
+      }, {
+        "itemId" : 7,
+        "turns" : 2,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 2,
+        "turns" : 1,
+        "x" : 4,
+        "y" : 1
+      }, {
+        "itemId" : 4,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 2
+      }, {
+        "itemId" : 8,
+        "turns" : 2,
+        "x" : 1,
+        "y" : 3
+      }, {
+        "itemId" : 6,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 3
+      } ],
+      "statesExplored" : 105391,
+      "solveMs" : 108
+    },
+    "areaBound" : 773,
+    "greedyValue" : 668
+  }, {
+    "id" : "c11",
+    "name" : "The Dragon's Hoard II",
+    "tier" : 4,
+    "w" : 6,
+    "h" : 5,
+    "seed" : 401000,
+    "derivedSeed" : 401006,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 80
+    }, {
+      "id" : 1,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 77
+    }, {
+      "id" : 2,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 84
+    }, {
+      "id" : 3,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 67
+    }, {
+      "id" : 4,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 92
+    }, {
+      "id" : 5,
+      "treasureId" : "ingot",
+      "shapeId" : "TRI_I",
+      "name" : "Silver Ingot",
+      "value" : 48
+    }, {
+      "id" : 6,
+      "treasureId" : "goblet",
+      "shapeId" : "PENT_U",
+      "name" : "Silver Goblet",
+      "value" : 125
+    }, {
+      "id" : 7,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 147
+    }, {
+      "id" : 8,
+      "treasureId" : "crown",
+      "shapeId" : "PENT_P",
+      "name" : "Golden Crown",
+      "value" : 130
+    }, {
+      "id" : 9,
+      "treasureId" : "chest",
+      "shapeId" : "TET_O",
+      "name" : "Iron Chest",
+      "value" : 68
+    }, {
+      "id" : 10,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 61
+    } ],
+    "optimum" : {
+      "value" : 735,
+      "placements" : [ {
+        "itemId" : 7,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 6,
+        "turns" : 3,
+        "x" : 2,
+        "y" : 0
+      }, {
+        "itemId" : 8,
+        "turns" : 0,
+        "x" : 4,
+        "y" : 0
+      }, {
+        "itemId" : 2,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 1
+      }, {
+        "itemId" : 1,
+        "turns" : 1,
+        "x" : 4,
+        "y" : 2
+      }, {
+        "itemId" : 0,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 3
+      }, {
+        "itemId" : 4,
+        "turns" : 0,
+        "x" : 2,
+        "y" : 3
+      } ],
+      "statesExplored" : 45802,
+      "solveMs" : 52
+    },
+    "areaBound" : 735,
+    "greedyValue" : 622
+  }, {
+    "id" : "c12",
+    "name" : "The Dragon's Hoard III",
+    "tier" : 4,
+    "w" : 6,
+    "h" : 5,
+    "seed" : 402000,
+    "derivedSeed" : 402030,
+    "items" : [ {
+      "id" : 0,
+      "treasureId" : "dagger",
+      "shapeId" : "TRI_L",
+      "name" : "Jeweled Dagger",
+      "value" : 66
+    }, {
+      "id" : 1,
+      "treasureId" : "goblet",
+      "shapeId" : "PENT_U",
+      "name" : "Silver Goblet",
+      "value" : 200
+    }, {
+      "id" : 2,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 88
+    }, {
+      "id" : 3,
+      "treasureId" : "staff",
+      "shapeId" : "TET_Z",
+      "name" : "Storm Staff",
+      "value" : 115
+    }, {
+      "id" : 4,
+      "treasureId" : "torc",
+      "shapeId" : "TET_S",
+      "name" : "Serpent Torc",
+      "value" : 67
+    }, {
+      "id" : 5,
+      "treasureId" : "amulet",
+      "shapeId" : "PENT_PLUS",
+      "name" : "Sun Amulet",
+      "value" : 140
+    }, {
+      "id" : 6,
+      "treasureId" : "scepter",
+      "shapeId" : "TET_J",
+      "name" : "Royal Scepter",
+      "value" : 128
+    }, {
+      "id" : 7,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 88
+    }, {
+      "id" : 8,
+      "treasureId" : "sword",
+      "shapeId" : "TET_I",
+      "name" : "Elven Sword",
+      "value" : 76
+    }, {
+      "id" : 9,
+      "treasureId" : "horn",
+      "shapeId" : "TET_L",
+      "name" : "Crystal Horn",
+      "value" : 88
+    }, {
+      "id" : 10,
+      "treasureId" : "idol",
+      "shapeId" : "TET_T",
+      "name" : "Dragon Idol",
+      "value" : 120
+    } ],
+    "optimum" : {
+      "value" : 879,
+      "placements" : [ {
+        "itemId" : 1,
+        "turns" : 1,
+        "x" : 0,
+        "y" : 0
+      }, {
+        "itemId" : 5,
+        "turns" : 0,
+        "x" : 1,
+        "y" : 0
+      }, {
+        "itemId" : 10,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 0
+      }, {
+        "itemId" : 3,
+        "turns" : 1,
+        "x" : 4,
+        "y" : 1
+      }, {
+        "itemId" : 2,
+        "turns" : 0,
+        "x" : 1,
+        "y" : 2
+      }, {
+        "itemId" : 6,
+        "turns" : 0,
+        "x" : 0,
+        "y" : 3
+      }, {
+        "itemId" : 7,
+        "turns" : 0,
+        "x" : 3,
+        "y" : 3
+      } ],
+      "statesExplored" : 20094,
+      "solveMs" : 47
+    },
+    "areaBound" : 879,
+    "greedyValue" : 717
+  } ]
+}

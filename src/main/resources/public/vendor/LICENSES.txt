@@ -1,0 +1,18 @@
+Vendored libraries (UMD builds, copied from the npm registry)
+=============================================================
+
+GSAP 3.15.1 - gsap.min.js
+  Copyright 2026, GreenSock. All rights reserved.
+  License: GreenSock standard "no charge" license (https://gsap.com/standard-license).
+  The file header keeps the license notice.
+
+ScrollTrigger 3.15.1 - ScrollTrigger.min.js
+  Part of GSAP 3.15.1, same copyright and license: GreenSock standard "no charge"
+  license (https://gsap.com/standard-license).
+
+Lenis 1.3.30 - lenis.min.js
+  Copyright 2024 Studio Freight.
+  License: MIT.
+
+No CDN and no runtime request is used: these files are served from this folder by
+the local server. Fonts and their licenses are described in ../fonts/LICENSES.txt.
